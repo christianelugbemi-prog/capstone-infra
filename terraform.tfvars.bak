@@ -1,0 +1,8 @@
+aws_region    = "us-east-1"
+instance_type = "t3.micro"
+environment   = "dev"
+project_name  = "capstone"
+ecr_repo_name = "capstone-app"
+
+ssh_key_name   = "capstone-key"
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCsnKrEfdDku+yhM6E4OJJ0WodGG3q7RvpfiIb1Z7Q9cKmb5HJMNvl7UnBOcxcEHaJ2BQRn1urcOlqIHK5wLAYFFRieqAqBBSf/rnx+iQZv989YI4mm0TPCwJXoleb5ySkvkxBgZgyM4evts6EpVNOqn9w68HJqZ1RkGe5WxVm/tXQeobFLcaaKF/PXe7Bi6+qy5hT0crXF3cWlyITgguRz4tTQIt8gBM8hXrkLK6cv8B9ufK1gZiEfZOoUTrVP5vlWSTYHzM5U5Y9o5RDE5NtBCcnB2km8EgfDXHGrusbfRTyT152vuWlkQBNchoknapqDQqP2UwrjIF+8artolPZLa1QxuIyrPe4Ekcw5Hv40o2WK84xgOjfwFQFLPsM2HTwB7s+ZsvK5uJxEVSUjBGLUvU/3nRZdMseQb8HAlZjU93Kgi44NOunE7CUvKhks2axSSARY0Zq8Ezi0aBXRPmr+u4xbih4qOr8HnV2rRqjadBryU9sF3tS5J7qCdb+/n3KoreiHdrO7Usyi2XJHzlUhYmli0q9gOz7/LoEo+27RhVlUvGH1O8UQSRvMhhSSNiAz0/fpSgi0ReYAumaQeImaZCs8SfwEIz7LDsMw8Allbp9/26BMlZoPRy9d7wMh7pNYiL9x99DCDBkOZTe9X62+qQt5leSC6Do1gyEkBtduLQ== capstone"
